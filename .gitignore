@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+local/
+
+# Data
+data/
+
+# venv
+.venv/
+
+# Audio sanity-check artifacts (regenerable)
+experiments/lejepa_audio/sanity_out/
+
+# Results (large tensors)
+results*/
+figures/
+logs/
+
+# Lean
+lean/.lake/
+lean/lake-packages/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+docs
+
+.claude
